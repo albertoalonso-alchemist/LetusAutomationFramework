@@ -1,12 +1,12 @@
 ﻿using Microsoft.Extensions.Configuration;
-using PlaywrightTests.Models;
+using LetusAutomationFramework.Models;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace PlaywrightTests.Utilities
+namespace LetusAutomationFramework.Utilities
 {
      public static class ConfigReader
     {

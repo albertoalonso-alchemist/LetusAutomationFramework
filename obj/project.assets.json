@@ -2834,23 +2834,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\admin\\.nuget\\packages\\": {},
+    "C:\\Users\\R5JQ\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\admin\\source\\repos\\PlaywrightTests\\LetusAutomationFramework.csproj",
+      "projectUniqueName": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\LetusAutomationFramework.csproj",
       "projectName": "LetusAutomationFramework",
-      "projectPath": "C:\\Users\\admin\\source\\repos\\PlaywrightTests\\LetusAutomationFramework.csproj",
-      "packagesPath": "C:\\Users\\admin\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\admin\\source\\repos\\PlaywrightTests\\obj\\",
+      "projectPath": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\LetusAutomationFramework.csproj",
+      "packagesPath": "C:\\Users\\R5JQ\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\R5JQ\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -2859,7 +2859,9 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-        "https://api.nuget.org/v3/index.json": {}
+        "C:\\Program Files\\dotnet\\library-packs": {},
+        "https://api.nuget.org/v3/index.json": {},
+        "https://packages.alm.eurofins.com/artifactory/api/nuget/nuget-eurofins-etus": {}
       },
       "frameworks": {
         "net8.0": {
@@ -2877,7 +2879,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.100"
+      "SdkAnalysisLevel": "9.0.300"
     },
     "frameworks": {
       "net8.0": {
@@ -2960,7 +2962,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.102/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.301/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

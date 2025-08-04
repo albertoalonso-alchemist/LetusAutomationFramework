@@ -6,11 +6,11 @@ using System.Threading.Tasks;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.Logging;
 using Microsoft.Playwright;
-using PlaywrightTests.Drivers;
-using PlaywrightTests.Models;
-using PlaywrightTests.Utilities;
+using LetusAutomationFramework.Drivers;
+using LetusAutomationFramework.Models;
+using LetusAutomationFramework.Utilities;
 
-namespace PlaywrightTests.Hooks
+namespace LetusAutomationFramework.Hooks
 {   
     public class HooksFixture : IAsyncLifetime    {
 

@@ -584,3 +584,277 @@ Actual:   "DEMOQA"
    at PlaywrightTests.Hooks.HooksBase.RunSafe(Func`1 testBody) in C:\Users\admin\source\repos\PlaywrightTests\Hooks\HooksBase.cs:line 41
 20:13:03 [Error] Test falló — Screenshot guardado en: "C:\Users\admin\source\repos\PlaywrightTests\Screenshots\TestTest\TestingTestTest2\TestingTestTest2_20250803_201303.png"
 20:13:03 [Information] Test finalizó correctamente.
+20:45:39 [Information] Este es el título de la página:"DEMOQA" 
+20:45:41 [Error] Test falló con excepción.
+Xunit.Sdk.EqualException: Assert.Equal() Failure: Strings differ
+                 ↓ (pos 6)
+Expected: "DEMOQAS"
+Actual:   "DEMOQA"
+   at Xunit.Assert.Equal(ReadOnlySpan`1 expected, ReadOnlySpan`1 actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 965
+   at Xunit.Assert.Equal(String expected, String actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 1342
+   at Xunit.Assert.Equal(String expected, String actual) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 849
+   at PlaywrightTests.Tests.TestTest.<TestingTestTest1>b__3_0() in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Tests\TestTest.cs:line 36
+   at PlaywrightTests.Hooks.HooksBase.RunSafe(Func`1 testBody) in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Hooks\HooksBase.cs:line 41
+20:45:42 [Error] Test falló — Screenshot guardado en: "C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Screenshots\TestTest\TestingTestTest1\TestingTestTest1_20250803_204541.png"
+20:45:42 [Information] Test finalizó correctamente.
+20:45:45 [Information] Iniciando "TestingTestTest2" 
+20:45:45 [Information] Este es el título de la página:"DEMOQA" 
+20:45:48 [Error] Test falló con excepción.
+Xunit.Sdk.EqualException: Assert.Equal() Failure: Strings differ
+                 ↓ (pos 6)
+Expected: "DEMOQAt"
+Actual:   "DEMOQA"
+   at Xunit.Assert.Equal(ReadOnlySpan`1 expected, ReadOnlySpan`1 actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 965
+   at Xunit.Assert.Equal(String expected, String actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 1342
+   at Xunit.Assert.Equal(String expected, String actual) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 849
+   at PlaywrightTests.Tests.TestTest.<TestingTestTest2>b__4_0() in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Tests\TestTest.cs:line 52
+   at PlaywrightTests.Hooks.HooksBase.RunSafe(Func`1 testBody) in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Hooks\HooksBase.cs:line 41
+20:45:48 [Error] Test falló — Screenshot guardado en: "C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Screenshots\TestTest\TestingTestTest2\TestingTestTest2_20250803_204548.png"
+20:45:48 [Information] Test finalizó correctamente.
+20:52:28 [Information] Iniciando "TestingTestTest2" 
+20:52:28 [Information] Este es el título de la página:"DEMOQA" 
+20:52:30 [Information] Finalizando "TestingTestTest2" 
+20:52:30 [Information] Test finalizó correctamente.
+20:52:33 [Information] Este es el título de la página:"DEMOQA" 
+20:52:35 [Information] Test finalizó correctamente.
+20:56:05 [Information] Iniciando "TestingTestTest2" 
+20:56:05 [Information] Este es el título de la página:"DEMOQA" 
+20:56:22 [Error] Test falló con excepción.
+Xunit.Sdk.EqualException: Assert.Equal() Failure: Strings differ
+                 ↓ (pos 6)
+Expected: "DEMOQAQ"
+Actual:   "DEMOQA"
+   at Xunit.Assert.Equal(ReadOnlySpan`1 expected, ReadOnlySpan`1 actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 965
+   at Xunit.Assert.Equal(String expected, String actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 1342
+   at Xunit.Assert.Equal(String expected, String actual) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 849
+   at LetusAutomationFramework.Tests.TestTest2.TestTest.<TestingTestTest2>b__4_0() in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Tests\TestTest2.cs:line 55
+   at PlaywrightTests.Hooks.HooksBase.RunSafe(Func`1 testBody) in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Hooks\HooksBase.cs:line 41
+20:56:23 [Error] Test falló — Screenshot guardado en: "C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Screenshots\TestTest\TestingTestTest2\TestingTestTest2_20250803_205622.png"
+20:56:23 [Information] Test finalizó correctamente.
+20:56:27 [Information] Este es el título de la página:"DEMOQA" 
+20:56:49 [Information] Test finalizó correctamente.
+21:00:05 [Information] Este es el título de la página:"DEMOQA" 
+21:00:21 [Error] Test falló con excepción.
+Xunit.Sdk.EqualException: Assert.Equal() Failure: Strings differ
+                 ↓ (pos 6)
+Expected: "DEMOQAS"
+Actual:   "DEMOQA"
+   at Xunit.Assert.Equal(ReadOnlySpan`1 expected, ReadOnlySpan`1 actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 965
+   at Xunit.Assert.Equal(String expected, String actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 1342
+   at Xunit.Assert.Equal(String expected, String actual) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 849
+   at PlaywrightTests.Tests.TestTest.<TestingTestTest1>b__3_0() in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Tests\TestTest.cs:line 36
+   at PlaywrightTests.Hooks.HooksBase.RunSafe(Func`1 testBody) in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Hooks\HooksBase.cs:line 41
+21:00:22 [Error] Test falló — Screenshot guardado en: "C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Screenshots\TestTest\TestingTestTest1\TestingTestTest1_20250803_210021.png"
+21:00:22 [Information] Test finalizó correctamente.
+21:00:25 [Information] Iniciando "TestingTestTest2" 
+21:00:25 [Information] Este es el título de la página:"DEMOQA" 
+21:00:42 [Error] Test falló con excepción.
+Xunit.Sdk.EqualException: Assert.Equal() Failure: Strings differ
+                 ↓ (pos 6)
+Expected: "DEMOQAt"
+Actual:   "DEMOQA"
+   at Xunit.Assert.Equal(ReadOnlySpan`1 expected, ReadOnlySpan`1 actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 965
+   at Xunit.Assert.Equal(String expected, String actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 1342
+   at Xunit.Assert.Equal(String expected, String actual) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 849
+   at PlaywrightTests.Tests.TestTest.<TestingTestTest2>b__4_0() in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Tests\TestTest.cs:line 52
+   at PlaywrightTests.Hooks.HooksBase.RunSafe(Func`1 testBody) in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Hooks\HooksBase.cs:line 41
+21:00:42 [Error] Test falló — Screenshot guardado en: "C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Screenshots\TestTest\TestingTestTest2\TestingTestTest2_20250803_210042.png"
+21:00:42 [Information] Test finalizó correctamente.
+21:16:22 [Information] Este es el título de la página:"DEMOQA" 
+21:16:23 [Information] Iniciando "TestingTestTest2" 
+21:16:23 [Information] Este es el título de la página:"DEMOQA" 
+21:16:25 [Error] Test falló con excepción.
+Xunit.Sdk.EqualException: Assert.Equal() Failure: Strings differ
+                 ↓ (pos 6)
+Expected: "DEMOQAQ"
+Actual:   "DEMOQA"
+   at Xunit.Assert.Equal(ReadOnlySpan`1 expected, ReadOnlySpan`1 actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 965
+   at Xunit.Assert.Equal(String expected, String actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 1342
+   at Xunit.Assert.Equal(String expected, String actual) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 849
+   at LetusAutomationFramework.Tests.TestTest2.TestTest.<TestingTestTest2>b__4_0() in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Tests\TestTest2.cs:line 55
+   at PlaywrightTests.Hooks.HooksBase.RunSafe(Func`1 testBody) in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Hooks\HooksBase.cs:line 41
+21:16:26 [Error] Test falló — Screenshot guardado en: "C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Screenshots\TestTest\TestingTestTest2\TestingTestTest2_20250803_211625.png"
+21:16:26 [Information] Test finalizó correctamente.
+21:16:29 [Information] Este es el título de la página:"DEMOQA" 
+21:16:31 [Information] Test finalizó correctamente.
+21:16:34 [Error] Test falló con excepción.
+Xunit.Sdk.EqualException: Assert.Equal() Failure: Strings differ
+                 ↓ (pos 6)
+Expected: "DEMOQAS"
+Actual:   "DEMOQA"
+   at Xunit.Assert.Equal(ReadOnlySpan`1 expected, ReadOnlySpan`1 actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 965
+   at Xunit.Assert.Equal(String expected, String actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 1342
+   at Xunit.Assert.Equal(String expected, String actual) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 849
+   at PlaywrightTests.Tests.TestTest.<TestingTestTest1>b__3_0() in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Tests\TestTest.cs:line 36
+   at PlaywrightTests.Hooks.HooksBase.RunSafe(Func`1 testBody) in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Hooks\HooksBase.cs:line 41
+21:16:34 [Error] Test falló — Screenshot guardado en: "C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Screenshots\TestTest\TestingTestTest1\TestingTestTest1_20250803_211634.png"
+21:16:34 [Information] Test finalizó correctamente.
+21:16:37 [Information] Iniciando "TestingTestTest2" 
+21:16:37 [Information] Este es el título de la página:"DEMOQA" 
+21:16:39 [Error] Test falló con excepción.
+Xunit.Sdk.EqualException: Assert.Equal() Failure: Strings differ
+                 ↓ (pos 6)
+Expected: "DEMOQAt"
+Actual:   "DEMOQA"
+   at Xunit.Assert.Equal(ReadOnlySpan`1 expected, ReadOnlySpan`1 actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 965
+   at Xunit.Assert.Equal(String expected, String actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 1342
+   at Xunit.Assert.Equal(String expected, String actual) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 849
+   at PlaywrightTests.Tests.TestTest.<TestingTestTest2>b__4_0() in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Tests\TestTest.cs:line 52
+   at PlaywrightTests.Hooks.HooksBase.RunSafe(Func`1 testBody) in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Hooks\HooksBase.cs:line 41
+21:16:39 [Error] Test falló — Screenshot guardado en: "C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Screenshots\TestTest\TestingTestTest2\TestingTestTest2_20250803_211639.png"
+21:16:39 [Information] Test finalizó correctamente.
+21:19:46 [Information] Iniciando "TestingTestTest4" 
+21:19:46 [Information] Este es el título de la página:"DEMOQA" 
+21:19:48 [Error] Test falló con excepción.
+Xunit.Sdk.EqualException: Assert.Equal() Failure: Strings differ
+                 ↓ (pos 6)
+Expected: "DEMOQAQ"
+Actual:   "DEMOQA"
+   at Xunit.Assert.Equal(ReadOnlySpan`1 expected, ReadOnlySpan`1 actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 965
+   at Xunit.Assert.Equal(String expected, String actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 1342
+   at Xunit.Assert.Equal(String expected, String actual) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 849
+   at LetusAutomationFramework.Tests.TestTest2.<TestingTestTest4>b__4_0() in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Tests\TestTest2.cs:line 54
+   at PlaywrightTests.Hooks.HooksBase.RunSafe(Func`1 testBody) in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Hooks\HooksBase.cs:line 41
+21:19:49 [Error] Test falló — Screenshot guardado en: "C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Screenshots\TestTest2\TestingTestTest4\TestingTestTest4_20250803_211948.png"
+21:19:49 [Information] Test finalizó correctamente.
+21:19:52 [Information] Este es el título de la página:"DEMOQA" 
+21:19:54 [Information] Test finalizó correctamente.
+21:34:25 [Information] Iniciando "TestingTestTest4" 
+21:34:26 [Information] Este es el título de la página:"DEMOQA" 
+21:34:28 [Error] Test falló con excepción.
+Xunit.Sdk.EqualException: Assert.Equal() Failure: Strings differ
+                 ↓ (pos 6)
+Expected: "DEMOQAQ"
+Actual:   "DEMOQA"
+   at Xunit.Assert.Equal(ReadOnlySpan`1 expected, ReadOnlySpan`1 actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 965
+   at Xunit.Assert.Equal(String expected, String actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 1342
+   at Xunit.Assert.Equal(String expected, String actual) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 849
+   at LetusAutomationFramework.Tests.TestTest2.<TestingTestTest4>b__4_0() in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Tests\TestTest2.cs:line 54
+   at PlaywrightTests.Hooks.HooksBase.RunSafe(Func`1 testBody) in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Hooks\HooksBase.cs:line 41
+21:34:28 [Error] Test fallo — Screenshot guardado en: "C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Screenshots\TestTest2\TestingTestTest4\TestingTestTest4_20250803_213428.png"
+21:34:28 [Information] Test finalizó correctamente.
+21:34:32 [Information] Este es el título de la página:"DEMOQA" 
+21:34:34 [Information] Test finalizó correctamente.
+21:44:09 [Information] Este es el título de la página:"DEMOQA" 
+21:44:09 [Information] Iniciando "TestingTestTest4" 
+21:44:09 [Information] Este es el título de la página:"DEMOQA" 
+21:44:12 [Error] Test falló con excepción.
+Xunit.Sdk.EqualException: Assert.Equal() Failure: Strings differ
+                 ↓ (pos 6)
+Expected: "DEMOQAQ"
+Actual:   "DEMOQA"
+   at Xunit.Assert.Equal(ReadOnlySpan`1 expected, ReadOnlySpan`1 actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 965
+   at Xunit.Assert.Equal(String expected, String actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 1342
+   at Xunit.Assert.Equal(String expected, String actual) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 849
+   at LetusAutomationFramework.Tests.TestTest2.<TestingTestTest4>b__4_0() in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Tests\TestTest2.cs:line 54
+   at PlaywrightTests.Hooks.HooksBase.RunSafe(Func`1 testBody) in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Hooks\HooksBase.cs:line 41
+21:44:12 [Error] Test fallo — Screenshot guardado en: "C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Screenshots\TestTest2\TestingTestTest4\TestingTestTest4_20250803_214412.png"
+21:44:12 [Information] Test finalizó correctamente.
+21:44:15 [Information] Este es el título de la página:"DEMOQA" 
+21:44:17 [Information] Test finalizó correctamente.
+21:44:20 [Error] Test falló con excepción.
+Xunit.Sdk.EqualException: Assert.Equal() Failure: Strings differ
+                 ↓ (pos 6)
+Expected: "DEMOQA3"
+Actual:   "DEMOQA"
+   at Xunit.Assert.Equal(ReadOnlySpan`1 expected, ReadOnlySpan`1 actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 965
+   at Xunit.Assert.Equal(String expected, String actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 1342
+   at Xunit.Assert.Equal(String expected, String actual) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 849
+   at LetusAutomationFramework.Tests.TestTest1.<TestingTestTest1>b__3_0() in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Tests\TestTest1.cs:line 37
+   at PlaywrightTests.Hooks.HooksBase.RunSafe(Func`1 testBody) in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Hooks\HooksBase.cs:line 41
+21:44:20 [Error] Test fallo — Screenshot guardado en: "C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Screenshots\TestTest1\TestingTestTest1\TestingTestTest1_20250803_214420.png"
+21:44:20 [Information] Test finalizó correctamente.
+21:44:23 [Information] Iniciando "TestingTestTest2" 
+21:44:23 [Information] Este es el título de la página:"DEMOQA" 
+21:44:25 [Error] Test falló con excepción.
+Xunit.Sdk.EqualException: Assert.Equal() Failure: Strings differ
+                 ↓ (pos 6)
+Expected: "DEMOQAQ"
+Actual:   "DEMOQA"
+   at Xunit.Assert.Equal(ReadOnlySpan`1 expected, ReadOnlySpan`1 actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 965
+   at Xunit.Assert.Equal(String expected, String actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 1342
+   at Xunit.Assert.Equal(String expected, String actual) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 849
+   at LetusAutomationFramework.Tests.TestTest1.<TestingTestTest2>b__4_0() in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Tests\TestTest1.cs:line 53
+   at PlaywrightTests.Hooks.HooksBase.RunSafe(Func`1 testBody) in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Hooks\HooksBase.cs:line 41
+21:44:25 [Error] Test fallo — Screenshot guardado en: "C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Screenshots\TestTest1\TestingTestTest2\TestingTestTest2_20250803_214425.png"
+21:44:25 [Information] Test finalizó correctamente.
+21:52:08 [Information] Iniciando "TestingTestTest4" 
+21:52:08 [Information] Este es el título de la página:"DEMOQA" 
+21:52:10 [Information] Este es el título de la página:"DEMOQA" 
+21:52:12 [Error] Test falló con excepción.
+Xunit.Sdk.EqualException: Assert.Equal() Failure: Strings differ
+                 ↓ (pos 6)
+Expected: "DEMOQA3"
+Actual:   "DEMOQA"
+   at Xunit.Assert.Equal(ReadOnlySpan`1 expected, ReadOnlySpan`1 actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 965
+   at Xunit.Assert.Equal(String expected, String actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 1342
+   at Xunit.Assert.Equal(String expected, String actual) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 849
+   at LetusAutomationFramework.Tests.TestTest1.<TestingTestTest1>b__3_0() in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Tests\TestTest1.cs:line 37
+   at LetusAutomationFramework.Hooks.HooksBase.RunSafe(Func`1 testBody) in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Hooks\HooksBase.cs:line 41
+21:52:12 [Error] Test fallo — Screenshot guardado en: "C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Screenshots\TestTest1\TestingTestTest1\TestingTestTest1_20250803_215212.png"
+21:52:12 [Information] Test finalizó correctamente.
+21:52:15 [Information] Iniciando "TestingTestTest2" 
+21:52:15 [Information] Este es el título de la página:"DEMOQA" 
+21:52:18 [Error] Test falló con excepción.
+Xunit.Sdk.EqualException: Assert.Equal() Failure: Strings differ
+                 ↓ (pos 6)
+Expected: "DEMOQAQ"
+Actual:   "DEMOQA"
+   at Xunit.Assert.Equal(ReadOnlySpan`1 expected, ReadOnlySpan`1 actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 965
+   at Xunit.Assert.Equal(String expected, String actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 1342
+   at Xunit.Assert.Equal(String expected, String actual) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 849
+   at LetusAutomationFramework.Tests.TestTest1.<TestingTestTest2>b__4_0() in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Tests\TestTest1.cs:line 53
+   at LetusAutomationFramework.Hooks.HooksBase.RunSafe(Func`1 testBody) in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Hooks\HooksBase.cs:line 41
+21:52:18 [Error] Test fallo — Screenshot guardado en: "C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Screenshots\TestTest1\TestingTestTest2\TestingTestTest2_20250803_215218.png"
+21:52:18 [Information] Test finalizó correctamente.
+21:52:19 [Error] Test falló con excepción.
+Microsoft.Playwright.TargetClosedException: Connection disposed
+   at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 201
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal, String title) in /_/src/Playwright/Transport/Connection.cs:line 499
+   at LetusAutomationFramework.Pages.DemoQaMainPage.elementsModule() in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Pages\DemoQaMainPage.cs:line 21
+   at LetusAutomationFramework.Tests.TestTest2.<TestingTestTest4>b__4_0() in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Tests\TestTest2.cs:line 53
+   at LetusAutomationFramework.Hooks.HooksBase.RunSafe(Func`1 testBody) in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Hooks\HooksBase.cs:line 41
+21:52:19 [Information] Test finalizó correctamente.
+21:54:21 [Information] Este es el título de la página:"DEMOQA" 
+21:54:21 [Information] Iniciando "TestingTestTest4" 
+21:54:21 [Information] Este es el título de la página:"DEMOQA" 
+21:54:23 [Error] Test falló con excepción.
+Xunit.Sdk.EqualException: Assert.Equal() Failure: Strings differ
+                 ↓ (pos 6)
+Expected: "DEMOQA3"
+Actual:   "DEMOQA"
+   at Xunit.Assert.Equal(ReadOnlySpan`1 expected, ReadOnlySpan`1 actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 965
+   at Xunit.Assert.Equal(String expected, String actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 1342
+   at Xunit.Assert.Equal(String expected, String actual) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 849
+   at LetusAutomationFramework.Tests.TestTest1.<TestingTestTest1>b__3_0() in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Tests\TestTest1.cs:line 37
+   at LetusAutomationFramework.Hooks.HooksBase.RunSafe(Func`1 testBody) in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Hooks\HooksBase.cs:line 41
+21:54:24 [Error] Test fallo — Screenshot guardado en: "C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Screenshots\TestTest1\TestingTestTest1\TestingTestTest1_20250803_215423.png"
+21:54:24 [Information] Test finalizó correctamente.
+21:54:27 [Information] Iniciando "TestingTestTest2" 
+21:54:27 [Information] Este es el título de la página:"DEMOQA" 
+21:54:29 [Error] Test falló con excepción.
+Xunit.Sdk.EqualException: Assert.Equal() Failure: Strings differ
+                 ↓ (pos 6)
+Expected: "DEMOQAQ"
+Actual:   "DEMOQA"
+   at Xunit.Assert.Equal(ReadOnlySpan`1 expected, ReadOnlySpan`1 actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 965
+   at Xunit.Assert.Equal(String expected, String actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 1342
+   at Xunit.Assert.Equal(String expected, String actual) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 849
+   at LetusAutomationFramework.Tests.TestTest1.<TestingTestTest2>b__4_0() in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Tests\TestTest1.cs:line 53
+   at LetusAutomationFramework.Hooks.HooksBase.RunSafe(Func`1 testBody) in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Hooks\HooksBase.cs:line 41
+21:54:29 [Error] Test fallo — Screenshot guardado en: "C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Screenshots\TestTest1\TestingTestTest2\TestingTestTest2_20250803_215429.png"
+21:54:29 [Information] Test finalizó correctamente.
+21:54:31 [Error] Test falló con excepción.
+Xunit.Sdk.EqualException: Assert.Equal() Failure: Strings differ
+                 ↓ (pos 6)
+Expected: "DEMOQAQ"
+Actual:   "DEMOQA"
+   at Xunit.Assert.Equal(ReadOnlySpan`1 expected, ReadOnlySpan`1 actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 965
+   at Xunit.Assert.Equal(String expected, String actual, Boolean ignoreCase, Boolean ignoreLineEndingDifferences, Boolean ignoreWhiteSpaceDifferences, Boolean ignoreAllWhiteSpace) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 1342
+   at Xunit.Assert.Equal(String expected, String actual) in /_/src/xunit.assert/Asserts/StringAsserts.cs:line 849
+   at LetusAutomationFramework.Tests.TestTest2.<TestingTestTest4>b__4_0() in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Tests\TestTest2.cs:line 54
+   at LetusAutomationFramework.Hooks.HooksBase.RunSafe(Func`1 testBody) in C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Hooks\HooksBase.cs:line 41
+21:54:32 [Error] Test fallo — Screenshot guardado en: "C:\Users\R5JQ\source\repos\LetusAutomationFrameworkV2\LetusAutomationFramework\Screenshots\TestTest2\TestingTestTest4\TestingTestTest4_20250803_215431.png"
+21:54:32 [Information] Test finalizó correctamente.
+21:54:34 [Information] Este es el título de la página:"DEMOQA" 
+21:54:37 [Information] Test finalizó correctamente.

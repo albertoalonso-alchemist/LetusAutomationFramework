@@ -1,6 +1,6 @@
 ﻿using Microsoft.Extensions.Logging;
 using Microsoft.Playwright;
-using PlaywrightTests.Utilities;
+using LetusAutomationFramework.Utilities;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -8,7 +8,7 @@ using System.Runtime.CompilerServices;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace PlaywrightTests.Hooks
+namespace LetusAutomationFramework.Hooks
 {
     public abstract class HooksBase : IClassFixture<HooksFixture>, IAsyncLifetime
     {
@@ -57,7 +57,7 @@ namespace PlaywrightTests.Hooks
                     FullPage = true
                 });
 
-                Logger.LogError("Test falló — Screenshot guardado en: {Path}", screenshotPath);
+                Logger.LogError("Test fallo — Screenshot guardado en: {Path}", screenshotPath);               
                 throw;
             }
         }

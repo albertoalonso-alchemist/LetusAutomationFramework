@@ -7,7 +7,7 @@ using System.Runtime.CompilerServices;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace PlaywrightTests.Utilities {     
+namespace LetusAutomationFramework.Utilities {     
     
         public static class TestContextProvider
         {

@@ -8,7 +8,7 @@ using Serilog;
 using Serilog.Extensions.Logging;
 using ILogger = Microsoft.Extensions.Logging.ILogger;
 
-namespace PlaywrightTests.Utilities
+namespace LetusAutomationFramework.Utilities
 {
     public static class LoggerFactoryBuilder
     {

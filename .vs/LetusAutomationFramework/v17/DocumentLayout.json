@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|c:\\users\\r5jq\\source\\repos\\letusautomationframeworkv2\\letusautomationframework\\tests\\testtest2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|solutionrelative:tests\\testtest2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|c:\\users\\r5jq\\source\\repos\\letusautomationframeworkv2\\letusautomationframework\\tests\\testtest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|solutionrelative:tests\\testtest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|c:\\users\\r5jq\\source\\repos\\letusautomationframeworkv2\\letusautomationframework\\drivers\\driverfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|solutionrelative:drivers\\driverfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|c:\\users\\r5jq\\source\\repos\\letusautomationframeworkv2\\letusautomationframework\\hooks\\hooksbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|solutionrelative:hooks\\hooksbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|c:\\users\\r5jq\\source\\repos\\letusautomationframeworkv2\\letusautomationframework\\hooks\\hooksfixture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|solutionrelative:hooks\\hooksfixture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|c:\\users\\r5jq\\source\\repos\\letusautomationframeworkv2\\letusautomationframework\\models\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|solutionrelative:models\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|c:\\users\\r5jq\\source\\repos\\letusautomationframeworkv2\\letusautomationframework\\pages\\demoqamainpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|solutionrelative:pages\\demoqamainpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|c:\\users\\r5jq\\source\\repos\\letusautomationframeworkv2\\letusautomationframework\\utilities\\assertionhelpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|solutionrelative:utilities\\assertionhelpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|c:\\users\\r5jq\\source\\repos\\letusautomationframeworkv2\\letusautomationframework\\utilities\\configreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|solutionrelative:utilities\\configreader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|c:\\users\\r5jq\\source\\repos\\letusautomationframeworkv2\\letusautomationframework\\utilities\\loggerfactorybuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|solutionrelative:utilities\\loggerfactorybuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|c:\\users\\r5jq\\source\\repos\\letusautomationframeworkv2\\letusautomationframework\\utilities\\testconexthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|solutionrelative:utilities\\testconexthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|c:\\users\\r5jq\\source\\repos\\letusautomationframeworkv2\\letusautomationframework\\utilities\\testcontextprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{805C66E4-2C8C-F8A8-BF02-0E0CA62FBF4A}|LetusAutomationFramework.csproj|solutionrelative:utilities\\testcontextprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DemoQaMainPage.cs",
+              "DocumentMoniker": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Pages\\DemoQaMainPage.cs",
+              "RelativeDocumentMoniker": "Pages\\DemoQaMainPage.cs",
+              "ToolTip": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Pages\\DemoQaMainPage.cs",
+              "RelativeToolTip": "Pages\\DemoQaMainPage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T02:47:06.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppSettings.cs",
+              "DocumentMoniker": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Models\\AppSettings.cs",
+              "RelativeDocumentMoniker": "Models\\AppSettings.cs",
+              "ToolTip": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Models\\AppSettings.cs",
+              "RelativeToolTip": "Models\\AppSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T02:46:57.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HooksFixture.cs",
+              "DocumentMoniker": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Hooks\\HooksFixture.cs",
+              "RelativeDocumentMoniker": "Hooks\\HooksFixture.cs",
+              "ToolTip": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Hooks\\HooksFixture.cs",
+              "RelativeToolTip": "Hooks\\HooksFixture.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T02:46:46.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HooksBase.cs",
+              "DocumentMoniker": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Hooks\\HooksBase.cs",
+              "RelativeDocumentMoniker": "Hooks\\HooksBase.cs",
+              "ToolTip": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Hooks\\HooksBase.cs",
+              "RelativeToolTip": "Hooks\\HooksBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T02:46:35.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DriverFactory.cs",
+              "DocumentMoniker": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Drivers\\DriverFactory.cs",
+              "RelativeDocumentMoniker": "Drivers\\DriverFactory.cs",
+              "ToolTip": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Drivers\\DriverFactory.cs",
+              "RelativeToolTip": "Drivers\\DriverFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T02:45:38.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TestTest1.cs",
+              "DocumentMoniker": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Tests\\TestTest1.cs",
+              "RelativeDocumentMoniker": "Tests\\TestTest1.cs",
+              "ToolTip": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Tests\\TestTest1.cs",
+              "RelativeToolTip": "Tests\\TestTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T02:42:05.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TestTest2.cs",
+              "DocumentMoniker": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Tests\\TestTest2.cs",
+              "RelativeDocumentMoniker": "Tests\\TestTest2.cs",
+              "ToolTip": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Tests\\TestTest2.cs",
+              "RelativeToolTip": "Tests\\TestTest2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T01:50:03.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AssertionHelpers.cs",
+              "DocumentMoniker": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Utilities\\AssertionHelpers.cs",
+              "RelativeDocumentMoniker": "Utilities\\AssertionHelpers.cs",
+              "ToolTip": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Utilities\\AssertionHelpers.cs",
+              "RelativeToolTip": "Utilities\\AssertionHelpers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T02:47:47.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ConfigReader.cs",
+              "DocumentMoniker": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Utilities\\ConfigReader.cs",
+              "RelativeDocumentMoniker": "Utilities\\ConfigReader.cs",
+              "ToolTip": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Utilities\\ConfigReader.cs",
+              "RelativeToolTip": "Utilities\\ConfigReader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T02:47:56.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoggerFactoryBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Utilities\\LoggerFactoryBuilder.cs",
+              "RelativeDocumentMoniker": "Utilities\\LoggerFactoryBuilder.cs",
+              "ToolTip": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Utilities\\LoggerFactoryBuilder.cs",
+              "RelativeToolTip": "Utilities\\LoggerFactoryBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T02:48:08.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TestConextHelper.cs",
+              "DocumentMoniker": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Utilities\\TestConextHelper.cs",
+              "RelativeDocumentMoniker": "Utilities\\TestConextHelper.cs",
+              "ToolTip": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Utilities\\TestConextHelper.cs",
+              "RelativeToolTip": "Utilities\\TestConextHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T02:48:20.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TestContextProvider.cs",
+              "DocumentMoniker": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Utilities\\TestContextProvider.cs",
+              "RelativeDocumentMoniker": "Utilities\\TestContextProvider.cs",
+              "ToolTip": "C:\\Users\\R5JQ\\source\\repos\\LetusAutomationFrameworkV2\\LetusAutomationFramework\\Utilities\\TestContextProvider.cs",
+              "RelativeToolTip": "Utilities\\TestContextProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T02:48:44.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

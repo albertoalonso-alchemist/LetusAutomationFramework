@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 using Serilog;
 using Serilog.Extensions.Logging;
 
-namespace PlaywrightTests.Utilities { 
+namespace LetusAutomationFramework.Utilities { 
     
      public static class AssertionHelpers
     {
